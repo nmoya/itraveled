@@ -3,7 +3,7 @@ const gallery = document.querySelector(".gallery-months");
 if (gallery) {
   const sections = [...gallery.querySelectorAll(".gallery-month")];
   const links = [...document.querySelectorAll(".gallery-month-nav a")];
-  const defaultId = `gallery-month-${gallery.dataset.defaultMonth}`;
+  const defaultId = `gallery-month-${new Date().getMonth() + 1}`;
 
   function showMonth(requestedId = window.location.hash.slice(1)) {
     const selectedId = sections.some((section) => section.id === requestedId)
