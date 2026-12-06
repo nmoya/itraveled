@@ -11205,6 +11205,44 @@
       "url": "journal/242-bordgame-w-friends/",
       "weeks_from_previous": 2.0,
       "year": 2026
+    },
+    {
+      "companions": [
+        {
+          "id": 9,
+          "name": "MF",
+          "slug": "9-mf",
+          "url": "people/9-mf/"
+        }
+      ],
+      "countries": [
+        {
+          "id": 14,
+          "name": "Netherlands",
+          "slug": "14-netherlands",
+          "url": "countries/14-netherlands/"
+        }
+      ],
+      "date_label": "December 2026",
+      "duration_days": 1,
+      "id": 243,
+      "month": 12,
+      "month_name": "December",
+      "name": "Agnolottini tradition",
+      "photograph_count": 0,
+      "route": [
+        {
+          "id": 132,
+          "name": "Sassenheim",
+          "slug": "132-sassenheim",
+          "url": "places/132-sassenheim/"
+        }
+      ],
+      "slug": "243-agnolottini-tradition",
+      "timeline_order": 237,
+      "url": "journal/243-agnolottini-tradition/",
+      "weeks_from_previous": 3.1,
+      "year": 2026
     }
   ]
 }

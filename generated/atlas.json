@@ -350,7 +350,7 @@
         288
       ],
       "slug": "14-netherlands",
-      "trip_count": 129,
+      "trip_count": 130,
       "url": "countries/14-netherlands/"
     },
     {
@@ -5522,14 +5522,24 @@
       },
       "first_year": 2019,
       "id": 132,
-      "last_year": 2025,
+      "last_year": 2026,
       "latitude": 52.2246356,
       "longitude": 4.5199218,
       "name": "Sassenheim",
       "slug": "132-sassenheim",
       "url": "places/132-sassenheim/",
-      "visit_count": 8,
+      "visit_count": 9,
       "visits": [
+        {
+          "date_label": "December 2026",
+          "id": 243,
+          "month": 12,
+          "month_name": "December",
+          "name": "Agnolottini tradition",
+          "slug": "243-agnolottini-tradition",
+          "url": "journal/243-agnolottini-tradition/",
+          "year": 2026
+        },
         {
           "date_label": "December 2025",
           "id": 221,
@@ -14302,6 +14312,20 @@
       ],
       "slug": "242-bordgame-w-friends",
       "url": "journal/242-bordgame-w-friends/",
+      "year": 2026
+    },
+    {
+      "date_label": "December 2026",
+      "duration_days": 1,
+      "id": 243,
+      "month": 12,
+      "month_name": "December",
+      "name": "Agnolottini tradition",
+      "route": [
+        132
+      ],
+      "slug": "243-agnolottini-tradition",
+      "url": "journal/243-agnolottini-tradition/",
       "year": 2026
     }
   ]

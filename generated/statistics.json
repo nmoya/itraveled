@@ -17,7 +17,7 @@
     "companions": 60,
     "countries": 35,
     "places": 291,
-    "trips": 237
+    "trips": 238
   },
   "milestones": [
     {
@@ -5681,6 +5681,21 @@
       "trips_taken": 237,
       "url": "journal/242-bordgame-w-friends/",
       "year": 2026
+    },
+    {
+      "countries_seen": 35,
+      "date_label": "December 2026",
+      "id": 243,
+      "month": 12,
+      "month_name": "December",
+      "name": "Agnolottini tradition",
+      "new_countries": [],
+      "new_places": [],
+      "places_seen": 291,
+      "slug": "243-agnolottini-tradition",
+      "trips_taken": 238,
+      "url": "journal/243-agnolottini-tradition/",
+      "year": 2026
     }
   ],
   "multi_country_trips": 16,
@@ -5996,7 +6011,7 @@
   ],
   "top_companions": [
     {
-      "count": 157,
+      "count": 158,
       "id": 9,
       "name": "MF",
       "slug": "9-mf",
@@ -6434,10 +6449,10 @@
       "url": "countries/13-united-states/"
     },
     {
-      "count": 145,
+      "count": 146,
       "id": 14,
       "name": "Netherlands",
-      "relative": 75.5,
+      "relative": 76.0,
       "slug": "14-netherlands",
       "url": "countries/14-netherlands/"
     },
@@ -8859,8 +8874,8 @@
           "month": "Nov"
         },
         {
-          "count": 0,
-          "intensity": 0,
+          "count": 1,
+          "intensity": 1,
           "month": "Dec"
         }
       ],
