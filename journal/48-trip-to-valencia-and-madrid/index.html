@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,9 +134,23 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="40.416782" data-longitude="-3.703507"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/87-madrid">Madrid</a></li>
+              
+              <li data-latitude="40.416782" data-longitude="-3.703507">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/87-madrid">Madrid</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=87" aria-label="Atlas: Madrid, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="39.4697065" data-longitude="-0.3763353"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/88-valencia">Valencia</a></li>
+              
+              <li data-latitude="39.4697065" data-longitude="-0.3763353">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/88-valencia">Valencia</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=88" aria-label="Atlas: Valencia, stop 2">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -164,6 +180,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/47-trip-to-paris/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Trip to Paris</strong>
+          <span>June 2016</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/49-work-trip-to-serbia/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Work trip to Serbia</strong>
+          <span>August 2016</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

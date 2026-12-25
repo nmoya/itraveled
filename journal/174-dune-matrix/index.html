@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,9 +134,23 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="51.9244424" data-longitude="4.47775"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/221-rotterdam">Rotterdam</a></li>
+              
+              <li data-latitude="51.9244424" data-longitude="4.47775">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/221-rotterdam">Rotterdam</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=221" aria-label="Atlas: Rotterdam, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="51.2211097" data-longitude="4.3997081"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/222-antwerp">Antwerp</a></li>
+              
+              <li data-latitude="51.2211097" data-longitude="4.3997081">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/222-antwerp">Antwerp</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=222" aria-label="Atlas: Antwerp, stop 2">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -155,6 +171,23 @@
 </div>
       </section>
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/128-trip-to-veluwe/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Trip to Veluwe</strong>
+          <span>November 2021</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/129-trip-to-bloemendaal/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Trip to Bloemendaal</strong>
+          <span>March 2022</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,9 +134,23 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="45.8426414" data-longitude="15.9622315"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/210-zagreb">Zagreb</a></li>
+              
+              <li data-latitude="45.8426414" data-longitude="15.9622315">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/210-zagreb">Zagreb</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=210" aria-label="Atlas: Zagreb, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="44.9581525" data-longitude="14.4139282"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/211-cres">Cres</a></li>
+              
+              <li data-latitude="44.9581525" data-longitude="14.4139282">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/211-cres">Cres</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=211" aria-label="Atlas: Cres, stop 2">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -189,6 +205,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/161-bbq-with-friends/">
+          <span class="eyebrow">Older journey</span>
+          <strong>BBQ with friends</strong>
+          <span>May 2023</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/163-sailing-lesson/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Sailing lesson</strong>
+          <span>July 2023</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

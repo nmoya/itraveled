@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,13 +134,41 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="51.2085526" data-longitude="3.226772"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/85-brugges">Brugges</a></li>
+              
+              <li data-latitude="51.2085526" data-longitude="3.226772">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/85-brugges">Brugges</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=85" aria-label="Atlas: Brugges, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="51.0538286" data-longitude="3.7250121"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/128-ghent">Ghent</a></li>
+              
+              <li data-latitude="51.0538286" data-longitude="3.7250121">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/128-ghent">Ghent</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=128" aria-label="Atlas: Ghent, stop 2">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="48.8534951" data-longitude="2.3483915"><span>3</span><a href="https://itraveled.nikolasmoya.com/places/38-paris">Paris</a></li>
+              
+              <li data-latitude="48.8534951" data-longitude="2.3483915">
+                <span>3</span>
+                <a href="https://itraveled.nikolasmoya.com/places/38-paris">Paris</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=38" aria-label="Atlas: Paris, stop 3">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="48.8035403" data-longitude="2.1266886"><span>4</span><a href="https://itraveled.nikolasmoya.com/places/47-versailles">Versailles</a></li>
+              
+              <li data-latitude="48.8035403" data-longitude="2.1266886">
+                <span>4</span>
+                <a href="https://itraveled.nikolasmoya.com/places/47-versailles">Versailles</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=47" aria-label="Atlas: Versailles, stop 4">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -178,6 +208,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/89-bike-ride-to-muidenberg/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Bike ride to Muidenberg</strong>
+          <span>April 2019</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/91-family-to-giethoorn/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Family to Giethoorn</strong>
+          <span>May 2019</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

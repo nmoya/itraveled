@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,7 +134,14 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="-27.1519159" data-longitude="-48.4875691"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/66-bombinhas">Bombinhas</a></li>
+              
+              <li data-latitude="-27.1519159" data-longitude="-48.4875691">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/66-bombinhas">Bombinhas</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=66" aria-label="Atlas: Bombinhas, stop 1">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -157,6 +166,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/23-curitiba-and-beto-carreiro/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Curitiba and Beto Carreiro</strong>
+          <span>September 2014</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/25-first-visit-s-j-do-triunfo/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>First visit S. J. Do Triunfo</strong>
+          <span>March 2015</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

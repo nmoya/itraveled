@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,13 +134,41 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="22.5726459" data-longitude="88.3638953"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/253-kolkata">Kolkata</a></li>
+              
+              <li data-latitude="22.5726459" data-longitude="88.3638953">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/253-kolkata">Kolkata</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=253" aria-label="Atlas: Kolkata, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="22.97503" data-longitude="88.43462"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/254-kalyani">Kalyani</a></li>
+              
+              <li data-latitude="22.97503" data-longitude="88.43462">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/254-kalyani">Kalyani</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=254" aria-label="Atlas: Kalyani, stop 2">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="28.6138954" data-longitude="77.2090057"><span>3</span><a href="https://itraveled.nikolasmoya.com/places/255-new-delhi">New Delhi</a></li>
+              
+              <li data-latitude="28.6138954" data-longitude="77.2090057">
+                <span>3</span>
+                <a href="https://itraveled.nikolasmoya.com/places/255-new-delhi">New Delhi</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=255" aria-label="Atlas: New Delhi, stop 3">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="27.1750075" data-longitude="78.0421013"><span>4</span><a href="https://itraveled.nikolasmoya.com/places/256-taj-mahal">Taj Mahal</a></li>
+              
+              <li data-latitude="27.1750075" data-longitude="78.0421013">
+                <span>4</span>
+                <a href="https://itraveled.nikolasmoya.com/places/256-taj-mahal">Taj Mahal</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=256" aria-label="Atlas: Taj Mahal, stop 4">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -278,6 +308,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/195-van-camping-in-france/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Van camping in France</strong>
+          <span>September 2024</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/197-sunny-belgrade/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Sunny Belgrade</strong>
+          <span>October 2024</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

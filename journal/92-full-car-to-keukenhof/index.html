@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,9 +134,23 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="52.2576098" data-longitude="4.5630329"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/83-lisse">Lisse</a></li>
+              
+              <li data-latitude="52.2576098" data-longitude="4.5630329">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/83-lisse">Lisse</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=83" aria-label="Atlas: Lisse, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="52.4750534" data-longitude="4.8179761"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/80-zaanse-schans">Zaanse Schans</a></li>
+              
+              <li data-latitude="52.4750534" data-longitude="4.8179761">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/80-zaanse-schans">Zaanse Schans</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=80" aria-label="Atlas: Zaanse Schans, stop 2">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -164,6 +180,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/91-family-to-giethoorn/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Family to Giethoorn</strong>
+          <span>May 2019</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/93-trip-to-muiden-volendam/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Trip to Muiden + Volendam</strong>
+          <span>May 2019</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

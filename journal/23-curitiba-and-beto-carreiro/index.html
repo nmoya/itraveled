@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,9 +134,23 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="-25.4295963" data-longitude="-49.2712724"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/53-curitiba">Curitiba</a></li>
+              
+              <li data-latitude="-25.4295963" data-longitude="-49.2712724">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/53-curitiba">Curitiba</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=53" aria-label="Atlas: Curitiba, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="-26.775418" data-longitude="-48.6465251"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/1-penha">Penha</a></li>
+              
+              <li data-latitude="-26.775418" data-longitude="-48.6465251">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/1-penha">Penha</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=1" aria-label="Atlas: Penha, stop 2">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -159,6 +175,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/22-wet-wild/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Wet &amp; Wild</strong>
+          <span>March 2014</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/24-first-scuba-diving-trip/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>First scuba diving trip!</strong>
+          <span>December 2014</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

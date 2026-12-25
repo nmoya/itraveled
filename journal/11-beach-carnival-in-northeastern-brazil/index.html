@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,11 +134,32 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="-3.7932167" data-longitude="-38.5280359"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/18-fortaleza">Fortaleza</a></li>
+              
+              <li data-latitude="-3.7932167" data-longitude="-38.5280359">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/18-fortaleza">Fortaleza</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=18" aria-label="Atlas: Fortaleza, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="-4.5244689" data-longitude="-37.7057441"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/16-canoa-quebrada">Canoa Quebrada</a></li>
+              
+              <li data-latitude="-4.5244689" data-longitude="-37.7057441">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/16-canoa-quebrada">Canoa Quebrada</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=16" aria-label="Atlas: Canoa Quebrada, stop 2">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="-3.6258588" data-longitude="-38.7256353"><span>3</span><a href="https://itraveled.nikolasmoya.com/places/17-cumbuco">Cumbuco</a></li>
+              
+              <li data-latitude="-3.6258588" data-longitude="-38.7256353">
+                <span>3</span>
+                <a href="https://itraveled.nikolasmoya.com/places/17-cumbuco">Cumbuco</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=17" aria-label="Atlas: Cumbuco, stop 3">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -173,6 +196,23 @@
 </div>
       </section>
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/10-first-cruise-trip/">
+          <span class="eyebrow">Older journey</span>
+          <strong>First cruise trip</strong>
+          <span>January 2011</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/31-pucpr-volunteering/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>PUCPR Volunteering</strong>
+          <span>August 2011</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

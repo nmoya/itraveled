@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,13 +134,41 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="-23.9609448" data-longitude="-46.3166316"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/15-santos">Santos</a></li>
+              
+              <li data-latitude="-23.9609448" data-longitude="-46.3166316">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/15-santos">Santos</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=15" aria-label="Atlas: Santos, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="-22.9110137" data-longitude="-43.2093727"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/14-rio-de-janeiro">Rio de Janeiro</a></li>
+              
+              <li data-latitude="-22.9110137" data-longitude="-43.2093727">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/14-rio-de-janeiro">Rio de Janeiro</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=14" aria-label="Atlas: Rio de Janeiro, stop 2">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="-34.9632342" data-longitude="-54.9439981"><span>3</span><a href="https://itraveled.nikolasmoya.com/places/13-punta-del-este">Punta del Este</a></li>
+              
+              <li data-latitude="-34.9632342" data-longitude="-54.9439981">
+                <span>3</span>
+                <a href="https://itraveled.nikolasmoya.com/places/13-punta-del-este">Punta del Este</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=13" aria-label="Atlas: Punta del Este, stop 3">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="-34.6095579" data-longitude="-58.3887904"><span>4</span><a href="https://itraveled.nikolasmoya.com/places/12-buenos-aires">Buenos Aires</a></li>
+              
+              <li data-latitude="-34.6095579" data-longitude="-58.3887904">
+                <span>4</span>
+                <a href="https://itraveled.nikolasmoya.com/places/12-buenos-aires">Buenos Aires</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=12" aria-label="Atlas: Buenos Aires, stop 4">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -175,6 +205,23 @@
 </div>
       </section>
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/8-foz-do-iguacu/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Foz do Iguaçu</strong>
+          <span>February 2010</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/11-beach-carnival-in-northeastern-brazil/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Beach Carnival in Northeastern Brazil</strong>
+          <span>February 2011</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

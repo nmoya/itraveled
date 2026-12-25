@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,13 +134,41 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="55.6867243" data-longitude="12.5700724"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/206-copenhagen">Copenhagen</a></li>
+              
+              <li data-latitude="55.6867243" data-longitude="12.5700724">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/206-copenhagen">Copenhagen</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=206" aria-label="Atlas: Copenhagen, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="55.6725342" data-longitude="12.5717657"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/207-ny-carlsberg-glyptotek">Ny Carlsberg Glyptotek</a></li>
+              
+              <li data-latitude="55.6725342" data-longitude="12.5717657">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/207-ny-carlsberg-glyptotek">Ny Carlsberg Glyptotek</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=207" aria-label="Atlas: Ny Carlsberg Glyptotek, stop 2">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="55.6734161" data-longitude="12.5691819"><span>3</span><a href="https://itraveled.nikolasmoya.com/places/208-tivoli">Tivoli</a></li>
+              
+              <li data-latitude="55.6734161" data-longitude="12.5691819">
+                <span>3</span>
+                <a href="https://itraveled.nikolasmoya.com/places/208-tivoli">Tivoli</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=208" aria-label="Atlas: Tivoli, stop 3">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="55.6856935" data-longitude="12.5774199"><span>4</span><a href="https://itraveled.nikolasmoya.com/places/209-rosenborg-castle">Rosenborg Castle</a></li>
+              
+              <li data-latitude="55.6856935" data-longitude="12.5774199">
+                <span>4</span>
+                <a href="https://itraveled.nikolasmoya.com/places/209-rosenborg-castle">Rosenborg Castle</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=209" aria-label="Atlas: Rosenborg Castle, stop 4">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -168,6 +198,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/159-start-yachting-weekend/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Start yachting weekend</strong>
+          <span>April 2023</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/161-bbq-with-friends/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>BBQ with friends</strong>
+          <span>May 2023</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

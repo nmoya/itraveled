@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,9 +134,23 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="52.2681597" data-longitude="4.5505786"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/82-keukenhof">Keukenhof</a></li>
+              
+              <li data-latitude="52.2681597" data-longitude="4.5505786">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/82-keukenhof">Keukenhof</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=82" aria-label="Atlas: Keukenhof, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="52.2576098" data-longitude="4.5630329"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/83-lisse">Lisse</a></li>
+              
+              <li data-latitude="52.2576098" data-longitude="4.5630329">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/83-lisse">Lisse</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=83" aria-label="Atlas: Lisse, stop 2">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -155,6 +171,23 @@
 </div>
       </section>
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/59-trip-to-muiden/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Trip to Muiden</strong>
+          <span>April 2017</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/61-work-trip-to-new-york/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Work trip to New York</strong>
+          <span>May 2017</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

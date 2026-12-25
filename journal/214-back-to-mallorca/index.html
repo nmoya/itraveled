@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,15 +134,50 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="39.7697409" data-longitude="3.0246803"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/263-sa-pobla">Sa Pobla</a></li>
+              
+              <li data-latitude="39.7697409" data-longitude="3.0246803">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/263-sa-pobla">Sa Pobla</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=263" aria-label="Atlas: Sa Pobla, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="39.8625398" data-longitude="3.1869633"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/265-platja-des-coll-baix">Platja des Coll Baix</a></li>
+              
+              <li data-latitude="39.8625398" data-longitude="3.1869633">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/265-platja-des-coll-baix">Platja des Coll Baix</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=265" aria-label="Atlas: Platja des Coll Baix, stop 2">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="39.8532473" data-longitude="3.1212505"><span>3</span><a href="https://itraveled.nikolasmoya.com/places/266-alcudia">Alcudia</a></li>
+              
+              <li data-latitude="39.8532473" data-longitude="3.1212505">
+                <span>3</span>
+                <a href="https://itraveled.nikolasmoya.com/places/266-alcudia">Alcudia</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=266" aria-label="Atlas: Alcudia, stop 3">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="39.5333286" data-longitude="3.3312663"><span>4</span><a href="https://itraveled.nikolasmoya.com/places/267-coves-del-drach">Coves del Drach</a></li>
+              
+              <li data-latitude="39.5333286" data-longitude="3.3312663">
+                <span>4</span>
+                <a href="https://itraveled.nikolasmoya.com/places/267-coves-del-drach">Coves del Drach</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=267" aria-label="Atlas: Coves del Drach, stop 4">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="39.8506618" data-longitude="2.7998533"><span>5</span><a href="https://itraveled.nikolasmoya.com/places/264-sa-calobra">Sa Calobra</a></li>
+              
+              <li data-latitude="39.8506618" data-longitude="2.7998533">
+                <span>5</span>
+                <a href="https://itraveled.nikolasmoya.com/places/264-sa-calobra">Sa Calobra</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=264" aria-label="Atlas: Sa Calobra, stop 5">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -205,6 +242,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/213-bbq-w-friends/">
+          <span class="eyebrow">Older journey</span>
+          <strong>BBQ w/ friends</strong>
+          <span>August 2025</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/215-1st-sailing-trip/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>1st Sailing trip!</strong>
+          <span>September 2025</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

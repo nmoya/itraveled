@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,13 +134,41 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="-25.4768503" data-longitude="-48.8322501"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/5-morretes">Morretes</a></li>
+              
+              <li data-latitude="-25.4768503" data-longitude="-48.8322501">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/5-morretes">Morretes</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=5" aria-label="Atlas: Morretes, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="-25.8187096" data-longitude="-48.534204"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/3-matinhos">Matinhos</a></li>
+              
+              <li data-latitude="-25.8187096" data-longitude="-48.534204">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/3-matinhos">Matinhos</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=3" aria-label="Atlas: Matinhos, stop 2">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="-25.5148822" data-longitude="-48.5226695"><span>3</span><a href="https://itraveled.nikolasmoya.com/places/6-paranagua">Paranaguá</a></li>
+              
+              <li data-latitude="-25.5148822" data-longitude="-48.5226695">
+                <span>3</span>
+                <a href="https://itraveled.nikolasmoya.com/places/6-paranagua">Paranaguá</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=6" aria-label="Atlas: Paranaguá, stop 3">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="-25.5345299" data-longitude="-48.3107471"><span>4</span><a href="https://itraveled.nikolasmoya.com/places/4-ilha-do-mel">Ilha do mel</a></li>
+              
+              <li data-latitude="-25.5345299" data-longitude="-48.3107471">
+                <span>4</span>
+                <a href="https://itraveled.nikolasmoya.com/places/4-ilha-do-mel">Ilha do mel</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=4" aria-label="Atlas: Ilha do mel, stop 4">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -159,6 +189,23 @@
 </div>
       </section>
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/2-betaras-beach/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Betaras Beach</strong>
+          <span>January 2002</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/4-guaratuba/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Guaratuba</strong>
+          <span>January 2006</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

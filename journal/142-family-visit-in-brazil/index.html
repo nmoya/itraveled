@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,11 +134,32 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="-22.9110137" data-longitude="-43.2093727"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/14-rio-de-janeiro">Rio de Janeiro</a></li>
+              
+              <li data-latitude="-22.9110137" data-longitude="-43.2093727">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/14-rio-de-janeiro">Rio de Janeiro</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=14" aria-label="Atlas: Rio de Janeiro, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="-25.4295963" data-longitude="-49.2712724"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/53-curitiba">Curitiba</a></li>
+              
+              <li data-latitude="-25.4295963" data-longitude="-49.2712724">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/53-curitiba">Curitiba</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=53" aria-label="Atlas: Curitiba, stop 2">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="-30.6747721" data-longitude="-51.3986199"><span>3</span><a href="https://itraveled.nikolasmoya.com/places/187-tapes">Tapes</a></li>
+              
+              <li data-latitude="-30.6747721" data-longitude="-51.3986199">
+                <span>3</span>
+                <a href="https://itraveled.nikolasmoya.com/places/187-tapes">Tapes</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=187" aria-label="Atlas: Tapes, stop 3">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -201,6 +224,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/141-spiel-des-jahres/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Spiel des jahres</strong>
+          <span>October 2022</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/143-kasteel-de-haar/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Kasteel de Haar</strong>
+          <span>November 2022</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,13 +134,41 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="40.7127281" data-longitude="-74.0060152"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/75-new-york">New York</a></li>
+              
+              <li data-latitude="40.7127281" data-longitude="-74.0060152">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/75-new-york">New York</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=75" aria-label="Atlas: New York, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="40.8466508" data-longitude="-73.8785937"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/72-bronx">Bronx</a></li>
+              
+              <li data-latitude="40.8466508" data-longitude="-73.8785937">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/72-bronx">Bronx</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=72" aria-label="Atlas: Bronx, stop 2">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="40.6526006" data-longitude="-73.9497211"><span>3</span><a href="https://itraveled.nikolasmoya.com/places/73-brooklyn">Brooklyn</a></li>
+              
+              <li data-latitude="40.6526006" data-longitude="-73.9497211">
+                <span>3</span>
+                <a href="https://itraveled.nikolasmoya.com/places/73-brooklyn">Brooklyn</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=73" aria-label="Atlas: Brooklyn, stop 3">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="40.5765081" data-longitude="-73.9929419"><span>4</span><a href="https://itraveled.nikolasmoya.com/places/74-coney-island">Coney Island</a></li>
+              
+              <li data-latitude="40.5765081" data-longitude="-73.9929419">
+                <span>4</span>
+                <a href="https://itraveled.nikolasmoya.com/places/74-coney-island">Coney Island</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=74" aria-label="Atlas: Coney Island, stop 4">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -193,6 +223,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/30-wedding-mattioli/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Wedding Mattioli</strong>
+          <span>June 2015</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/33-chiago-trip/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Chiago trip</strong>
+          <span>September 2015</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

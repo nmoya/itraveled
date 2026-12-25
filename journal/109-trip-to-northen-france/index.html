@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,11 +134,32 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="49.7735712" data-longitude="4.7206939"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/147-charleville-mezieres">Charleville-Mezieres</a></li>
+              
+              <li data-latitude="49.7735712" data-longitude="4.7206939">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/147-charleville-mezieres">Charleville-Mezieres</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=147" aria-label="Atlas: Charleville-Mezieres, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="49.7033759" data-longitude="4.9433409"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/148-sedan">Sedan</a></li>
+              
+              <li data-latitude="49.7033759" data-longitude="4.9433409">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/148-sedan">Sedan</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=148" aria-label="Atlas: Sedan, stop 2">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="49.7949836" data-longitude="5.0672528"><span>3</span><a href="https://itraveled.nikolasmoya.com/places/146-bouillon">Bouillon</a></li>
+              
+              <li data-latitude="49.7949836" data-longitude="5.0672528">
+                <span>3</span>
+                <a href="https://itraveled.nikolasmoya.com/places/146-bouillon">Bouillon</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=146" aria-label="Atlas: Bouillon, stop 3">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -166,6 +189,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/110-birthday-party-in-sassenhein/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Birthday party in Sassenhein</strong>
+          <span>June 2020</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/111-trip-to-zandvoort/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Trip to Zandvoort</strong>
+          <span>August 2020</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

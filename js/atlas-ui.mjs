@@ -1,3 +1,5 @@
+import { normalize } from "./destination-names.mjs";
+
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (character) => ({
   "&": "&amp;",
   "<": "&lt;",
@@ -6,10 +8,10 @@ const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (character) => (
   "'": "&#039;",
 })[character]);
 
-const normalize = (value) => String(value).normalize("NFD")
-  .replace(/[\u0300-\u036f]/g, "")
-  .toLocaleLowerCase()
-  .trim();
+const countryCounts = ({ place_count, trip_count }) =>
+  `${place_count} ${place_count === 1 ? "place" : "places"} &middot; ${trip_count} ${trip_count === 1 ? "trip" : "trips"}`;
+
+export const isMapped = (place) => Number.isFinite(place.latitude) && Number.isFinite(place.longitude);
 
 export const distanceBetween = (first, second) => {
   const radians = Math.PI / 180;
@@ -42,7 +44,7 @@ export const createAtlas = async (root, hooks = {}) => {
   const places = new Map(data.places.map((place) => [place.id, place]));
   const countries = new Map(data.countries.map((country) => [country.id, country]));
   const trips = new Map(data.trips.map((trip) => [trip.id, trip]));
-  const mappedPlaces = data.places.filter((place) => place.latitude !== null && place.longitude !== null);
+  const mappedPlaces = data.places.filter(isMapped);
   let matches = [];
   let activeIndex = -1;
   let selection = null;
@@ -67,7 +69,7 @@ export const createAtlas = async (root, hooks = {}) => {
     }
     results.innerHTML = matches.map((match, index) => {
       const detail = match.type === "country"
-        ? `${match.item.place_count} places &middot; ${match.item.trip_count} trips`
+        ? countryCounts(match.item)
         : `${escapeHtml(match.item.country.name)} &middot; ${match.item.visit_count} ${match.item.visit_count === 1 ? "trip" : "trips"}`;
       return `<button type="button" role="option" id="atlas-search-result-${index}" aria-selected="${index === activeIndex}" data-result-index="${index}"><span>${escapeHtml(match.item.name)}</span><small>${detail}</small></button>`;
     }).join("");
@@ -80,6 +82,7 @@ export const createAtlas = async (root, hooks = {}) => {
   const updateUrl = (type, id, replace = false) => {
     const url = new URL(window.location.href);
     url.hash = type && id ? `${type}=${id}` : "";
+    if (url.href === window.location.href) return;
     appliedUrlSelection = url.hash.slice(1);
     window.history[replace ? "replaceState" : "pushState"](null, "", url);
   };
@@ -88,31 +91,51 @@ export const createAtlas = async (root, hooks = {}) => {
     dossier.innerHTML = `<div class="atlas-dossier-empty"><p class="eyebrow">Geographic index</p><h2>Explore the map</h2><p>Select a place or search the atlas. Browse the complete <a href="${siteUrl("places/")}">place</a> and <a href="${siteUrl("countries/")}">country</a> indexes.</p><dl><div><dt>Places</dt><dd>${data.places.length}</dd></div><div><dt>Countries</dt><dd>${data.countries.length}</dd></div><div><dt>Trips</dt><dd>${data.trips.length}</dd></div></dl></div>`;
   };
 
-  const renderPlace = (place) => {
-    const visits = place.visits.map((visit) => {
-      const trip = trips.get(visit.id);
-      const route = trip.route.map((id) => places.get(id)?.name).filter(Boolean).join(" <span aria-hidden=\"true\">&#8594;</span> ");
+  const tripList = (journeys) => {
+    const cards = journeys.map((trip) => {
+      const route = trip.route.map((id) => places.get(id)?.name).filter(Boolean).map(escapeHtml).join(" <span aria-hidden=\"true\">&#8594;</span> ");
       return `<a class="atlas-trip-card" href="${siteUrl(trip.url)}" data-trip-id="${trip.id}"><time>${escapeHtml(trip.date_label)}</time><strong>${escapeHtml(trip.name)}</strong><span>${route || "One recorded destination"}</span></a>`;
     }).join("");
-    dossier.innerHTML = `<article class="atlas-place-dossier"><h2>${escapeHtml(place.name)}&nbsp;<a class="atlas-place-title-link" href="${siteUrl(place.url)}" aria-label="Open place journal" title="Open place journal">&#8599;</a></h2><p class="atlas-dossier-country"><a href="${siteUrl(place.country.url)}">${escapeHtml(place.country.name)}</a> &middot; ${place.visit_count} ${place.visit_count === 1 ? "trip" : "trips"} &middot; ${place.first_year === place.last_year ? place.first_year : `${place.first_year}-${place.last_year}`}</p><h3>Trips</h3><div class="atlas-trip-list">${visits}</div></article>`;
+    return `<h3>Trips</h3><div class="atlas-trip-list">${cards}</div>`;
+  };
+
+  const renderPlace = (place) => {
+    const visits = place.visits.map((visit) => trips.get(visit.id));
+    const years = place.first_year === place.last_year ? place.first_year : `${place.first_year}-${place.last_year}`;
+    dossier.innerHTML = `<article class="atlas-place-dossier">
+      <h2>${escapeHtml(place.name)}</h2>
+      <p class="atlas-dossier-country"><a href="${siteUrl(place.country.url)}">${escapeHtml(place.country.name)}</a> &middot; ${place.visit_count} ${place.visit_count === 1 ? "trip" : "trips"} &middot; ${years}${isMapped(place) ? "" : " &middot; Not mapped"}</p>
+      <a class="atlas-place-link" href="${siteUrl(place.url)}">Open place journal &#8599;</a>
+      ${tripList(visits)}
+    </article>`;
   };
 
   const renderCountry = (country) => {
     const countryPlaces = country.places.map((id) => places.get(id)).filter(Boolean)
       .sort((first, second) => first.name.localeCompare(second.name));
     const buttons = countryPlaces.map((place) => `<button type="button" data-place-id="${place.id}"><span>${escapeHtml(place.name)}</span><strong>${place.visit_count} ${place.visit_count === 1 ? "trip" : "trips"}</strong></button>`).join("");
-    dossier.innerHTML = `<article class="atlas-place-dossier atlas-country-dossier"><p class="eyebrow">Country index</p><h2>${escapeHtml(country.name)}</h2><p class="atlas-dossier-country">${country.place_count} places &middot; ${country.trip_count} trips</p><a class="atlas-place-link" href="${siteUrl(country.url)}">Open country journal &#8599;</a><h3>Recorded places</h3><div class="atlas-country-place-list">${buttons}</div></article>`;
+    const ids = new Set(country.places);
+    const visits = data.trips.filter((trip) => trip.route.some((id) => ids.has(id))).reverse();
+    dossier.innerHTML = `<article class="atlas-place-dossier atlas-country-dossier">
+      <p class="eyebrow">Country index</p>
+      <h2>${escapeHtml(country.name)}</h2>
+      <p class="atlas-dossier-country">${countryCounts(country)}</p>
+      <a class="atlas-place-link" href="${siteUrl(country.url)}">Open country journal &#8599;</a>
+      <h3>Recorded places</h3><div class="atlas-country-place-list">${buttons}</div>
+      ${tripList(visits)}
+    </article>`;
   };
 
   const selectPlace = (id, options = {}) => {
     const place = places.get(Number(id));
     if (!place) return;
-    const nearby = place.latitude === null ? [] : nearbyPlaces(place);
+    const nearby = isMapped(place) ? nearbyPlaces(place) : [];
     selection = { type: "place", id: place.id };
     search.value = place.name;
     closeResults();
     status.textContent = "";
     renderPlace(place);
+    dossier.scrollTop = 0;
     hooks.onPlace?.(place, nearby, options);
     if (options.updateUrl !== false) updateUrl("place", place.id, options.replaceUrl);
   };
@@ -126,6 +149,7 @@ export const createAtlas = async (root, hooks = {}) => {
     closeResults();
     status.textContent = "";
     renderCountry(country);
+    dossier.scrollTop = 0;
     hooks.onCountry?.(country, countryPlaces, options);
     if (options.updateUrl !== false) updateUrl("country", country.id, options.replaceUrl);
   };
@@ -177,7 +201,10 @@ export const createAtlas = async (root, hooks = {}) => {
   });
   dossier.addEventListener("click", (event) => {
     const button = event.target.closest("[data-place-id]");
-    if (button) selectPlace(button.dataset.placeId);
+    if (button) {
+      selectPlace(button.dataset.placeId);
+      dossier.querySelector(".atlas-place-link").focus();
+    }
   });
   dossier.addEventListener("pointerover", (event) => {
     const trip = event.target.closest("[data-trip-id]");
@@ -217,7 +244,12 @@ export const createAtlas = async (root, hooks = {}) => {
     getSelection: () => selection,
   };
   renderEmptyDossier();
-  await hooks.onReady?.(controller);
+  try {
+    await hooks.onReady?.(controller);
+  } catch (error) {
+    if (!hooks.onMapError) throw error;
+    hooks.onMapError(error);
+  }
   const applyUrlSelection = (instant = true) => {
     const key = window.location.hash.slice(1);
     if (key === appliedUrlSelection) return;

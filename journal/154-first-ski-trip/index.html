@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,11 +134,32 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="45.4641943" data-longitude="9.1896346"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/92-milan">Milan</a></li>
+              
+              <li data-latitude="45.4641943" data-longitude="9.1896346">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/92-milan">Milan</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=92" aria-label="Atlas: Milan, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="45.0270271" data-longitude="6.8583464"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/194-sauze-d-oulx">Sauze d&#39;Oulx</a></li>
+              
+              <li data-latitude="45.0270271" data-longitude="6.8583464">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/194-sauze-d-oulx">Sauze d&#39;Oulx</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=194" aria-label="Atlas: Sauze d&#39;Oulx, stop 2">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="45.0677551" data-longitude="7.6824892"><span>3</span><a href="https://itraveled.nikolasmoya.com/places/195-turin">Turin</a></li>
+              
+              <li data-latitude="45.0677551" data-longitude="7.6824892">
+                <span>3</span>
+                <a href="https://itraveled.nikolasmoya.com/places/195-turin">Turin</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=195" aria-label="Atlas: Turin, stop 3">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -181,6 +204,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/153-heemskerk-lesson/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Heemskerk lesson</strong>
+          <span>February 2023</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/155-day-trip-in-marken/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Day trip in Marken</strong>
+          <span>February 2023</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

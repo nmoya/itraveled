@@ -1,5 +1,5 @@
 import * as maplibregl from "../vendor/maplibre-gl/6.12.0/maplibre-gl.mjs";
-import { createAtlas } from "./atlas-ui.mjs";
+import { createAtlas, isMapped } from "./atlas-ui.mjs";
 import { collapseAttribution } from "./map-common.mjs";
 
 maplibregl.setWorkerUrl(new URL(
@@ -90,7 +90,7 @@ const splitAtDateLine = (coordinates) => {
 const routeCollection = (trip) => {
   if (!trip || !atlas) return { type: "FeatureCollection", features: [] };
   const coordinates = trip.route.map((id) => atlas.places.get(id))
-    .filter((place) => place && place.latitude !== null && place.longitude !== null)
+    .filter((place) => place && isMapped(place))
     .map((place) => [place.longitude, place.latitude]);
   return {
     type: "FeatureCollection",
@@ -194,8 +194,7 @@ const addJournalLayers = (places) => {
   });
 };
 
-const fitPlaces = (places, options = {}) => {
-  const mapped = places.filter((place) => place.latitude !== null && place.longitude !== null);
+const fitPlaces = (mapped, options = {}) => {
   if (!mapped.length) return;
   const bounds = new maplibregl.LngLatBounds();
   mapped.forEach((place) => bounds.extend([place.longitude, place.latitude]));
@@ -268,12 +267,19 @@ const start = async () => {
           map.on("mouseleave", layer, () => { map.getCanvas().style.cursor = ""; });
         }
       },
+      onMapError: (error) => {
+        console.error(error);
+        map?.remove();
+        map = undefined;
+        mapElement.removeAttribute("aria-busy");
+        mapElement.innerHTML = "<p class=\"atlas-map-error\">The interactive map could not be loaded. Search and journal links remain available.</p>";
+      },
       onPlace: (place, nearby, options) => {
         if (!map) return;
         map.setProjection({ type: "mercator" });
-        map.getSource("atlas-selection")?.setData(collection(place.latitude === null ? [] : [place]));
+        map.getSource("atlas-selection")?.setData(collection(isMapped(place) ? [place] : []));
         map.getSource("atlas-nearby")?.setData(collection(nearby));
-        if (place.latitude !== null) map.easeTo({
+        if (isMapped(place)) map.easeTo({
           center: [place.longitude, place.latitude],
           zoom: 7.5,
           duration: options.instant || reducedMotionQuery.matches ? 0 : 1000,
@@ -283,8 +289,9 @@ const start = async () => {
         if (!map) return;
         map.setProjection({ type: "mercator" });
         map.getSource("atlas-selection")?.setData(collection([]));
-        map.getSource("atlas-nearby")?.setData(collection(places.filter((place) => place.latitude !== null)));
-        fitPlaces(places, options);
+        const mapped = places.filter(isMapped);
+        map.getSource("atlas-nearby")?.setData(collection(mapped));
+        fitPlaces(mapped, options);
       },
       onTripFocus: (trip) => map?.getSource("atlas-route")?.setData(routeCollection(trip)),
       onTripBlur: () => map?.getSource("atlas-route")?.setData(routeCollection()),
@@ -303,7 +310,7 @@ const start = async () => {
     map?.remove();
     map = undefined;
     mapElement.removeAttribute("aria-busy");
-    mapElement.innerHTML = "<p class=\"atlas-map-error\">The interactive map could not be loaded. Search and journal links remain available.</p>";
+    mapElement.innerHTML = "<p class=\"atlas-map-error\">The atlas could not be loaded.</p>";
   }
 };
 

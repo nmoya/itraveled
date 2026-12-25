@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,9 +134,23 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="52.3301851" data-longitude="5.0692658"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/95-muiden">Muiden</a></li>
+              
+              <li data-latitude="52.3301851" data-longitude="5.0692658">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/95-muiden">Muiden</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=95" aria-label="Atlas: Muiden, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="52.4963759" data-longitude="5.0682736"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/97-volendam">Volendam</a></li>
+              
+              <li data-latitude="52.4963759" data-longitude="5.0682736">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/97-volendam">Volendam</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=97" aria-label="Atlas: Volendam, stop 2">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -148,6 +164,23 @@
 
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/92-full-car-to-keukenhof/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Full car to keukenhof!</strong>
+          <span>May 2019</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/94-work-trip-to-the-portland-office/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Work trip to the Portland Office</strong>
+          <span>June 2019</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

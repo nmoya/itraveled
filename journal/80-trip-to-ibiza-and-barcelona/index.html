@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,9 +134,23 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="41.3825802" data-longitude="2.177073"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/114-barcelona">Barcelona</a></li>
+              
+              <li data-latitude="41.3825802" data-longitude="2.177073">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/114-barcelona">Barcelona</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=114" aria-label="Atlas: Barcelona, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="38.9743901" data-longitude="1.4197463"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/115-ibiza">Ibiza</a></li>
+              
+              <li data-latitude="38.9743901" data-longitude="1.4197463">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/115-ibiza">Ibiza</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=115" aria-label="Atlas: Ibiza, stop 2">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -174,6 +190,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/79-visiting-haarlem-city-center/">
+          <span class="eyebrow">Older journey</span>
+          <strong>Visiting Haarlem city center</strong>
+          <span>August 2018</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/81-day-trip-to-delft/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Day trip to Delft</strong>
+          <span>September 2018</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>

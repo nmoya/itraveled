@@ -82,28 +82,30 @@
 <body>
   <div class="content travel-shell">
     <header>
-    <div class="main" id="main_title">
-        <a href="https://itraveled.nikolasmoya.com">itraveled</a>
-    </div>
-
-    <nav>
-        
-        
-        
-        
-            <a href="https://itraveled.nikolasmoya.com">Statistics</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/atlas">Atlas</a>
-        
-            <a href="https://itraveled.nikolasmoya.com/gallery">Gallery</a>
-        
-
-        
-
-        
-    </nav>
+  <div class="main" id="main_title">
+    <a href="https://itraveled.nikolasmoya.com">itraveled</a>
+  </div>
+  <nav aria-label="Main">
+    
+    
+      
+      <a href="https://itraveled.nikolasmoya.com"
+        >Statistics</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/timeline"
+        aria-current="location"
+        >All trips</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/atlas"
+        >Atlas</a>
+    
+      
+      <a href="https://itraveled.nikolasmoya.com/gallery"
+        >Gallery</a>
+    
+  </nav>
 </header>
 
     
@@ -132,9 +134,23 @@
           <p class="eyebrow">Route</p>
           <ol data-trip-route>
             
-              <li data-latitude="-25.4246132" data-longitude="-49.8200496"><span>1</span><a href="https://itraveled.nikolasmoya.com/places/77-witmarsum">Witmarsum</a></li>
+              
+              <li data-latitude="-25.4246132" data-longitude="-49.8200496">
+                <span>1</span>
+                <a href="https://itraveled.nikolasmoya.com/places/77-witmarsum">Witmarsum</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=77" aria-label="Atlas: Witmarsum, stop 1">Atlas</a>
+                
+              </li>
             
-              <li data-latitude="-25.682971" data-longitude="-50.29492"><span>2</span><a href="https://itraveled.nikolasmoya.com/places/67-sao-joao-do-triunfo">São João do Triunfo</a></li>
+              
+              <li data-latitude="-25.682971" data-longitude="-50.29492">
+                <span>2</span>
+                <a href="https://itraveled.nikolasmoya.com/places/67-sao-joao-do-triunfo">São João do Triunfo</a>
+                
+                  <a class="route-atlas" href="https://itraveled.nikolasmoya.com/atlas/#place=67" aria-label="Atlas: São João do Triunfo, stop 2">Atlas</a>
+                
+              </li>
             
           </ol>
         </section>
@@ -159,6 +175,23 @@
       </section>
     
     
+    <nav class="trip-navigation" aria-label="Journey navigation">
+      
+        <a rel="prev" href="https://itraveled.nikolasmoya.com/journal/34-nl-visa-in-sao-paulo/">
+          <span class="eyebrow">Older journey</span>
+          <strong>NL Visa in Sao Paulo</strong>
+          <span>December 2015</span>
+        </a>
+      
+      <a class="all-trips" href="https://itraveled.nikolasmoya.com/timeline">All trips</a>
+      
+        <a rel="next" href="https://itraveled.nikolasmoya.com/journal/36-move-to-amsterdam/">
+          <span class="eyebrow">Newer journey</span>
+          <strong>Move to Amsterdam</strong>
+          <span>December 2015</span>
+        </a>
+      
+    </nav>
   </article>
 </main>
 <script type="module" src="https://itraveled.nikolasmoya.com/js/trip-map.mjs"></script>
