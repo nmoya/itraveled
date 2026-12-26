@@ -350,7 +350,7 @@
         288
       ],
       "slug": "14-netherlands",
-      "trip_count": 130,
+      "trip_count": 131,
       "url": "countries/14-netherlands/"
     },
     {
@@ -5528,8 +5528,18 @@
       "name": "Sassenheim",
       "slug": "132-sassenheim",
       "url": "places/132-sassenheim/",
-      "visit_count": 9,
+      "visit_count": 10,
       "visits": [
+        {
+          "date_label": "December 2026",
+          "id": 244,
+          "month": 12,
+          "month_name": "December",
+          "name": "Xmas + Bday V.C",
+          "slug": "244-xmas-bday-v-c",
+          "url": "journal/244-xmas-bday-v-c/",
+          "year": 2026
+        },
         {
           "date_label": "December 2026",
           "id": 243,
@@ -14326,6 +14336,20 @@
       ],
       "slug": "243-agnolottini-tradition",
       "url": "journal/243-agnolottini-tradition/",
+      "year": 2026
+    },
+    {
+      "date_label": "December 2026",
+      "duration_days": 1,
+      "id": 244,
+      "month": 12,
+      "month_name": "December",
+      "name": "Xmas + Bday V.C",
+      "route": [
+        132
+      ],
+      "slug": "244-xmas-bday-v-c",
+      "url": "journal/244-xmas-bday-v-c/",
       "year": 2026
     }
   ]

@@ -17,7 +17,7 @@
     "companions": 60,
     "countries": 35,
     "places": 291,
-    "trips": 238
+    "trips": 239
   },
   "milestones": [
     {
@@ -5696,6 +5696,21 @@
       "trips_taken": 238,
       "url": "journal/243-agnolottini-tradition/",
       "year": 2026
+    },
+    {
+      "countries_seen": 35,
+      "date_label": "December 2026",
+      "id": 244,
+      "month": 12,
+      "month_name": "December",
+      "name": "Xmas + Bday V.C",
+      "new_countries": [],
+      "new_places": [],
+      "places_seen": 291,
+      "slug": "244-xmas-bday-v-c",
+      "trips_taken": 239,
+      "url": "journal/244-xmas-bday-v-c/",
+      "year": 2026
     }
   ],
   "multi_country_trips": 16,
@@ -6011,7 +6026,7 @@
   ],
   "top_companions": [
     {
-      "count": 158,
+      "count": 159,
       "id": 9,
       "name": "MF",
       "slug": "9-mf",
@@ -6060,7 +6075,7 @@
       "url": "people/10-zw/"
     },
     {
-      "count": 9,
+      "count": 10,
       "id": 5,
       "name": "GS",
       "slug": "5-gs",
@@ -6449,10 +6464,10 @@
       "url": "countries/13-united-states/"
     },
     {
-      "count": 146,
+      "count": 147,
       "id": 14,
       "name": "Netherlands",
-      "relative": 76.0,
+      "relative": 76.6,
       "slug": "14-netherlands",
       "url": "countries/14-netherlands/"
     },
@@ -8874,8 +8889,8 @@
           "month": "Nov"
         },
         {
-          "count": 1,
-          "intensity": 1,
+          "count": 2,
+          "intensity": 2,
           "month": "Dec"
         }
       ],
