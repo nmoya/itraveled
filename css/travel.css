@@ -81,14 +81,12 @@ main { min-height: 65vh; }
 .calendar-month { align-self: end; text-align: center; }
 .calendar-year { align-self: center; }
 .calendar-cell { border: 1px solid var(--bordercl); }
-a.calendar-cell { display: grid; font-size: var(--chart-label-size); font-weight: 700; place-items: center; }
 a.calendar-cell:hover, a.calendar-cell:focus-visible { background: var(--paper); color: var(--ink); outline: 2px solid var(--ink); outline-offset: -2px; }
 .calendar-0 { background: transparent; }
 .calendar-1 { background: rgba(var(--moss-rgb), .16); }
 .calendar-2 { background: rgba(var(--moss-rgb), .32); }
 .calendar-3 { background: rgba(var(--moss-rgb), .5); }
 .calendar-4 { background: var(--moss); }
-a.calendar-4 { color: var(--paper); }
 .leaderboards { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; }
 .ranking-note { color: var(--muted); font-size: .8rem; margin: -12px 0 18px; }
 .rank-list { counter-reset: rank; list-style: none; margin: 0; padding: 0; }

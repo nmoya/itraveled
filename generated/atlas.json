@@ -5545,9 +5545,9 @@
           "id": 243,
           "month": 12,
           "month_name": "December",
-          "name": "Agnolottini tradition",
-          "slug": "243-agnolottini-tradition",
-          "url": "journal/243-agnolottini-tradition/",
+          "name": "Agnolini tradition",
+          "slug": "243-agnolini-tradition",
+          "url": "journal/243-agnolini-tradition/",
           "year": 2026
         },
         {
@@ -5555,9 +5555,9 @@
           "id": 221,
           "month": 12,
           "month_name": "December",
-          "name": "Agnolottini day",
-          "slug": "221-agnolottini-day",
-          "url": "journal/221-agnolottini-day/",
+          "name": "Agnolini day",
+          "slug": "221-agnolini-day",
+          "url": "journal/221-agnolini-day/",
           "year": 2025
         },
         {
@@ -5565,9 +5565,9 @@
           "id": 201,
           "month": 12,
           "month_name": "December",
-          "name": "Agnolottini",
-          "slug": "201-agnolottini",
-          "url": "journal/201-agnolottini/",
+          "name": "Agnolini",
+          "slug": "201-agnolini",
+          "url": "journal/201-agnolini/",
           "year": 2024
         },
         {
@@ -5585,9 +5585,9 @@
           "id": 137,
           "month": 8,
           "month_name": "August",
-          "name": "Agnolottini",
-          "slug": "137-agnolottini",
-          "url": "journal/137-agnolottini/",
+          "name": "Agnolini",
+          "slug": "137-agnolini",
+          "url": "journal/137-agnolini/",
           "year": 2022
         },
         {
@@ -12896,12 +12896,12 @@
       "id": 137,
       "month": 8,
       "month_name": "August",
-      "name": "Agnolottini",
+      "name": "Agnolini",
       "route": [
         132
       ],
-      "slug": "137-agnolottini",
-      "url": "journal/137-agnolottini/",
+      "slug": "137-agnolini",
+      "url": "journal/137-agnolini/",
       "year": 2022
     },
     {
@@ -13711,12 +13711,12 @@
       "id": 201,
       "month": 12,
       "month_name": "December",
-      "name": "Agnolottini",
+      "name": "Agnolini",
       "route": [
         132
       ],
-      "slug": "201-agnolottini",
-      "url": "journal/201-agnolottini/",
+      "slug": "201-agnolini",
+      "url": "journal/201-agnolini/",
       "year": 2024
     },
     {
@@ -14003,12 +14003,12 @@
       "id": 221,
       "month": 12,
       "month_name": "December",
-      "name": "Agnolottini day",
+      "name": "Agnolini day",
       "route": [
         132
       ],
-      "slug": "221-agnolottini-day",
-      "url": "journal/221-agnolottini-day/",
+      "slug": "221-agnolini-day",
+      "url": "journal/221-agnolini-day/",
       "year": 2025
     },
     {
@@ -14330,12 +14330,12 @@
       "id": 243,
       "month": 12,
       "month_name": "December",
-      "name": "Agnolottini tradition",
+      "name": "Agnolini tradition",
       "route": [
         132
       ],
-      "slug": "243-agnolottini-tradition",
-      "url": "journal/243-agnolottini-tradition/",
+      "slug": "243-agnolini-tradition",
+      "url": "journal/243-agnolini-tradition/",
       "year": 2026
     },
     {
